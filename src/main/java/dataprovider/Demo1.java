@@ -19,8 +19,13 @@ public class Demo1 {
 		 driver.manage().timeouts().implicitlyWait(10, TimeUnit.SECONDS);
 		  driver.manage().window().maximize();
 		  driver.get("https://www.flipkart.com/");
+		  Thread.sleep(5000);
+		  driver.findElement(By.xpath("//span[@class=\"b3wTlE\"]")).click();
+		  Thread.sleep(5000);
 		  driver.findElement(By.xpath("//input[@placeholder=\"Search for Products, Brands and More\"]")).sendKeys(Search);
 		driver.findElement(By.xpath("//button[@type=\"submit\"]")).click();
+		
+		
 		  
 	  }
 	  

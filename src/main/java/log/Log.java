@@ -9,7 +9,7 @@ public class Log {
 	
 	private static final org.apache.logging.log4j.Logger Log= LogManager.getLogger(Log.class.getName());
 	 public static void info(String message) {
-		 Log.info(message);
+		 log.Log.info(message);
 		 extentLog(message);
 	 }
 	 

@@ -2,12 +2,12 @@
 <testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-08-07T00:13:08 IST" name="Default suite" finished-at="2025-08-07T00:13:45 IST" duration-ms="36500">
+  <suite started-at="2026-04-22T13:01:44 IST" name="Default suite" finished-at="2026-04-22T13:02:34 IST" duration-ms="50533">
     <groups>
     </groups>
-    <test started-at="2025-08-07T00:13:08 IST" name="Default test" finished-at="2025-08-07T00:13:45 IST" duration-ms="36500">
+    <test started-at="2026-04-22T13:01:44 IST" name="Default test" finished-at="2026-04-22T13:02:34 IST" duration-ms="50533">
       <class name="dataprovider.Demo1">
-        <test-method signature="Demo(java.lang.String)[pri:0, instance:dataprovider.Demo1@65e98b1c]" started-at="2025-08-07T00:13:08 IST" name="Demo" data-provider="logincreds" finished-at="2025-08-07T00:13:18 IST" duration-ms="9668" status="PASS">
+        <test-method signature="Demo(java.lang.String)[pri:0, instance:dataprovider.Demo1@1aafa419]" started-at="2026-04-22T13:01:44 IST" name="Demo" data-provider="logincreds" finished-at="2026-04-22T13:02:01 IST" duration-ms="17044" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -18,7 +18,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Demo -->
-        <test-method signature="Demo(java.lang.String)[pri:0, instance:dataprovider.Demo1@65e98b1c]" started-at="2025-08-07T00:13:18 IST" name="Demo" data-provider="logincreds" finished-at="2025-08-07T00:13:30 IST" duration-ms="11736" status="PASS">
+        <test-method signature="Demo(java.lang.String)[pri:0, instance:dataprovider.Demo1@1aafa419]" started-at="2026-04-22T13:02:01 IST" name="Demo" data-provider="logincreds" finished-at="2026-04-22T13:02:17 IST" duration-ms="15707" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -29,7 +29,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Demo -->
-        <test-method signature="Demo(java.lang.String)[pri:0, instance:dataprovider.Demo1@65e98b1c]" started-at="2025-08-07T00:13:30 IST" name="Demo" data-provider="logincreds" finished-at="2025-08-07T00:13:45 IST" duration-ms="14833" status="PASS">
+        <test-method signature="Demo(java.lang.String)[pri:0, instance:dataprovider.Demo1@1aafa419]" started-at="2026-04-22T13:02:17 IST" name="Demo" data-provider="logincreds" finished-at="2026-04-22T13:02:34 IST" duration-ms="17685" status="PASS">
           <params>
             <param index="0">
               <value>
